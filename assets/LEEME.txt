@@ -1,0 +1,7 @@
+Recursos personales
+
+Las seis fotos actuales estan junto a index.html y se enlazan como JPEG:
+- foto1.jpeg a foto6.jpeg
+
+La musica musica.mp3 tambien esta junto a index.html.
+Comienza unicamente al pulsar el control «Musica» de la pagina.

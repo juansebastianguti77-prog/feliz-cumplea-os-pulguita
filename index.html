@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#26163f">
+  <meta name="description" content="Un pequeño mundo mágico hecho con cariño para Ana María, nuestra Pulguita.">
+  <title>Un mundo mágico para Pulguita ✦</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#intro">Saltar al contenido</a>
+  <button class="music-toggle" type="button" aria-label="Reproducir música" aria-pressed="false"><span class="music-icon" aria-hidden="true">♫</span><span class="music-label">Música</span><span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
+  <nav class="story-nav" aria-label="Navegación de la historia"><a class="nav-brand" href="#inicio" aria-label="Volver al inicio">✺ <span>PARA PULGUITA</span></a><div class="nav-links"><a href="#intro">La historia</a><a href="#carta">La carta</a><a href="#recuerdos">Recuerdos</a><a href="#linternas">Un deseo</a></div></nav>
+  <div class="ambient-petals" aria-hidden="true"></div>
+  <audio id="birthday-music" src="musica.mp3" loop preload="none"></audio>
+
+  <main>
+    <section class="hero night-scene" id="inicio" aria-labelledby="hero-title">
+      <div class="sky-stars" aria-hidden="true"></div><div class="hero-orb orb-one" aria-hidden="true"></div><div class="hero-orb orb-two" aria-hidden="true"></div>
+      <div class="hero-art" aria-hidden="true"><div class="sun-mark">✺</div><div class="tower"><div class="roof"></div><div class="tower-body"><span class="window"></span><span class="window window-small"></span><span class="vine">〰</span></div></div><div class="golden-hair"></div><span class="hero-butterfly">✦</span></div>
+      <div class="hero-content"><p class="eyebrow">UNA CELEBRACIÓN PARA ALGUIEN IRREPETIBLE</p><h1 id="hero-title">Happy<br><span>Birthday</span></h1><p class="hero-name">Ana María</p><p class="hero-note">Bienvenida a tu pequeño mundo mágico, <strong>Pulguita</strong></p><a class="button button-gold" href="#intro">Descubrir mi sorpresa <span aria-hidden="true">♡</span></a></div>
+      <a class="scroll-cue" href="#intro" aria-label="Bajar a la siguiente sección"><span></span></a>
+      <div class="hero-footer"><span>HECHO CON MUCHO CARIÑO</span><span>✧ &nbsp; TU PROPIO CUENTO COMIENZA AQUÍ &nbsp; ✧</span></div>
+    </section>
+
+    <section class="intro section" id="intro" aria-labelledby="intro-title">
+      <div class="section-kicker">✦ &nbsp; PARA TI, PULGUITA &nbsp; ✦</div><div class="intro-grid reveal"><div><p class="eyebrow">UN DÍA TAN BONITO COMO TÚ</p><h2 id="intro-title">Hoy el mundo<br>celebra a <em>Pulguita</em></h2></div><div class="intro-copy"><p>Hay personas que hacen que los días comunes se sientan especiales. Tú eres una de ellas, Ana María.</p><p>Gracias por tu amistad, por tu manera de iluminar todo y por cada recuerdo que hemos hecho juntas. Hoy este pequeño universo existe para recordarte lo querida, valiosa y maravillosa que eres.</p><span class="signature">Con mucho cariño, siempre <b>♡</b></span></div></div>
+      <span class="flower flower-a" aria-hidden="true">✿</span><span class="flower flower-b" aria-hidden="true">✾</span><span class="butterfly butterfly-a" aria-hidden="true">୨୧</span>
+    </section>
+
+    <section class="letter-section section" id="carta" aria-labelledby="letter-title">
+      <div class="section-heading reveal"><p class="eyebrow">UNAS PALABRAS QUE VIENEN DEL CORAZÓN</p><h2 id="letter-title">Una carta <em>para ti</em></h2><p>Hay cosas bonitas que merecen abrirse despacito.</p></div>
+      <div class="letter-stage reveal"><div class="letter-glow" aria-hidden="true"></div><article class="letter-paper" aria-label="Carta de cumpleaños"><div class="paper-flower">✿</div><p class="letter-date">EN TU DÍA ESPECIAL</p><div class="letter-text"><p>¡Feliz cumpleaños, Ana María!</p><p>Hoy quiero desearte un día lleno de alegría, amor y momentos que siempre recuerdes.</p><p>Gracias por tu amistad, por las risas, por los momentos compartidos y por ser una persona tan especial en mi vida.</p><p>Deseo que cumplas cada uno de tus sueños, que la vida te sorprenda con cosas hermosas y que nunca pierdas esa esencia tan bonita que te caracteriza.</p><p>Espero que sigamos creando recuerdos, viviendo aventuras y compartiendo muchísimas historias.</p><p>Nunca olvides lo valiosa que eres, Pulguita.</p><p>Con mucho cariño, para ti. <span>💜</span></p></div><div class="letter-signature">Siempre, con cariño</div></article><div class="envelope"><div class="envelope-back"></div><div class="envelope-pocket"></div><div class="envelope-flap"></div><div class="envelope-seal">♡</div></div></div><button class="button button-outline letter-button" type="button" aria-expanded="false">Abrir mi carta <span aria-hidden="true">✉</span></button>
+    </section>
+
+    <section class="gallery-section section" id="recuerdos" aria-labelledby="gallery-title"><div class="section-heading reveal"><p class="eyebrow">PEQUEÑOS INSTANTES, GRANDES RECUERDOS</p><h2 id="gallery-title">Nuestro rincón <em>de recuerdos</em></h2><p>Un espacio para los momentos que siempre queremos guardar.</p></div><div class="gallery-grid">
+      <button class="polaroid reveal" type="button" data-photo="foto1.jpeg" data-caption="Un recuerdo bonito"><span class="photo-frame"><img src="foto1.jpeg" alt="Un recuerdo bonito de Ana María" loading="lazy"><span class="photo-placeholder">✿<small>TU FOTO AQUÍ</small></span></span><span class="photo-caption">Un recuerdo bonito <i>♡</i></span></button>
+      <button class="polaroid reveal" type="button" data-photo="foto2.jpeg" data-caption="Días para atesorar"><span class="photo-frame"><img src="foto2.jpeg" alt="Un día para atesorar con Ana María" loading="lazy"><span class="photo-placeholder">✧<small>TU FOTO AQUÍ</small></span></span><span class="photo-caption">Días para atesorar <i>♡</i></span></button>
+      <button class="polaroid reveal" type="button" data-photo="foto3.jpeg" data-caption="Aventuras juntas"><span class="photo-frame"><img src="foto3.jpeg" alt="Una aventura juntas con Ana María" loading="lazy"><span class="photo-placeholder">❀<small>TU FOTO AQUÍ</small></span></span><span class="photo-caption">Aventuras juntas <i>♡</i></span></button>
+      <button class="polaroid reveal" type="button" data-photo="foto4.jpeg" data-caption="Un momento especial"><span class="photo-frame"><img src="foto4.jpeg" alt="Un momento especial con Ana María" loading="lazy"><span class="photo-placeholder">✿<small>TU FOTO AQUÍ</small></span></span><span class="photo-caption">Un momento especial <i>♡</i></span></button>
+      <button class="polaroid reveal" type="button" data-photo="foto5.jpeg" data-caption="Risas que se quedan"><span class="photo-frame"><img src="foto5.jpeg" alt="Un recuerdo entre risas con Ana María" loading="lazy"><span class="photo-placeholder">✧<small>TU FOTO AQUÍ</small></span></span><span class="photo-caption">Risas que se quedan <i>♡</i></span></button>
+      <button class="polaroid reveal" type="button" data-photo="foto6.jpeg" data-caption="Siempre nuestra amistad"><span class="photo-frame"><img src="foto6.jpeg" alt="Un recuerdo que celebra su amistad" loading="lazy"><span class="photo-placeholder">❀<small>TU FOTO AQUÍ</small></span></span><span class="photo-caption">Siempre nuestra amistad <i>♡</i></span></button>
+    </div></section>
+
+    <section class="surprise-section section" id="sorpresas" aria-labelledby="surprise-title"><div class="surprise-copy reveal"><p class="eyebrow">UNA SORPRESITA PARA TI</p><h2 id="surprise-title">Pequeñas sorpresas <em>para ti</em></h2><p>Dentro hay deseos, aventuras y un poquito de magia. ¿Descubrimos uno?</p><div class="wish-message" aria-live="polite">Tu próxima sorpresa te está esperando… <span>✧</span></div></div><div class="gift-wrap reveal"><div class="gift-sparkles" aria-hidden="true"></div><div class="gift-box" aria-hidden="true"><div class="gift-lid"><span class="gift-bow">∞</span></div><div class="gift-body"><i></i><i></i></div></div><button class="button button-lilac gift-button" type="button">Abrir una sorpresa <span>✧</span></button></div></section>
+
+    <section class="lantern-section night-scene" id="linternas" aria-labelledby="lantern-title"><div class="lantern-moon" aria-hidden="true"></div><div class="sky-stars lantern-stars" aria-hidden="true"></div><div class="lantern-field" aria-hidden="true"></div><div class="lantern-content reveal"><p class="eyebrow">PIDE UN DESEO AL UNIVERSO</p><h2 id="lantern-title">Que nunca dejes<br>de perseguir <em>tus sueños</em></h2><p>Que cada sueño encuentre su camino hasta ti.</p><button class="button button-gold launch-button" type="button">Lanzar una linterna <span>✧</span></button></div><div class="shoreline" aria-hidden="true"></div></section>
+
+    <section class="final-section section" id="final" aria-labelledby="final-title"><div class="final-sun" aria-hidden="true">✺</div><div class="final-content reveal"><p class="eyebrow">Y QUE LA MAGIA TE ACOMPAÑE SIEMPRE</p><h2 id="final-title">¡Feliz cumpleaños,<br><em>Pulguita!</em></h2><p>Que tu vida esté llena de magia, que nunca dejes de soñar y que siempre tengas una razón para brillar.</p><span class="signature">Con mucho cariño, para Ana María. <b>💜</b></span><a class="button button-outline" href="#inicio">Volver al comienzo <span>↑</span></a></div><div class="final-garland" aria-hidden="true">✿　✦　❀　✧　✿　♡　❀　✦　✿</div></section>
+  </main>
+  <dialog class="photo-modal" aria-label="Fotografía ampliada"><button class="modal-close" type="button" aria-label="Cerrar fotografía">×</button><img src="" alt=""><p></p></dialog>
+</body>
+</html>
+
